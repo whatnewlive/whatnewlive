@@ -1,0 +1,19 @@
+[2025-09-21 07:34:46][notice]Start restoring wp-content.
+[2025-09-21 07:34:46][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_all.part002.zip
+[2025-09-21 07:34:46][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_all.part002.zip succeeded.
+[2025-09-21 07:34:46][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_content.zip index:0
+[2025-09-21 07:34:46][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_content.zip index:0 finished.
+[2025-09-21 07:34:46][notice]End restore wp-content.
+[2025-09-21 07:34:48][notice]Start restoring upload.
+[2025-09-21 07:34:48][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_all.part002.zip
+[2025-09-21 07:34:49][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_all.part002.zip succeeded.
+[2025-09-21 07:34:49][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_uploads.zip index:0
+[2025-09-21 07:34:50][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_uploads.zip index:0 finished.
+[2025-09-21 07:34:50][notice]End restore upload.
+[2025-09-21 07:34:53][notice]Start restoring wp-core.
+[2025-09-21 07:34:53][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_all.part002.zip
+[2025-09-21 07:34:53][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_all.part002.zip succeeded.
+[2025-09-21 07:34:53][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_core.zip
+[2025-09-21 07:35:10][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_core.zip succeeded.
+[2025-09-21 07:35:10][notice]End restore wp-core.
+[2025-09-21 07:35:20][notice]Deleting temp files.

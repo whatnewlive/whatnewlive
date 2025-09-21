@@ -1,0 +1,1003 @@
+[2025-09-21 07:42:58][notice]Start restoring themes.
+[2025-09-21 07:42:58][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_all.part001.zip
+[2025-09-21 07:42:58][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_all.part001.zip succeeded.
+[2025-09-21 07:42:58][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_themes.zip index:0
+[2025-09-21 07:42:58][notice]Start restoring themes.
+[2025-09-21 07:42:58][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_themes.zip index:0
+[2025-09-21 07:42:58][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_themes.zip index:0 finished.
+[2025-09-21 07:42:58][notice]End restore themes.
+[2025-09-21 07:43:01][notice]Start restoring themes.
+[2025-09-21 07:43:01][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_themes.zip index:1000
+[2025-09-21 07:43:01][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_themes.zip index:1000 finished.
+[2025-09-21 07:43:01][notice]End restore themes.
+[2025-09-21 07:43:04][notice]Start restoring plugin.
+[2025-09-21 07:43:04][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_all.part001.zip
+[2025-09-21 07:43:05][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_themes.zip index:0 finished.
+[2025-09-21 07:43:05][notice]End restore themes.
+[2025-09-21 07:43:05][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_all.part001.zip succeeded.
+[2025-09-21 07:43:05][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:0
+[2025-09-21 07:43:05][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:0 finished.
+[2025-09-21 07:43:05][notice]End restore plugin.
+[2025-09-21 07:43:07][notice]Start restoring plugin.
+[2025-09-21 07:43:07][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:1000
+[2025-09-21 07:43:07][notice]Start restoring plugin.
+[2025-09-21 07:43:08][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:1000
+[2025-09-21 07:43:08][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:1000 finished.
+[2025-09-21 07:43:08][notice]End restore plugin.
+[2025-09-21 07:43:08][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:1000 finished.
+[2025-09-21 07:43:08][notice]End restore plugin.
+[2025-09-21 07:43:10][notice]Start restoring plugin.
+[2025-09-21 07:43:10][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:2000
+[2025-09-21 07:43:10][notice]Start restoring plugin.
+[2025-09-21 07:43:10][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:2000
+[2025-09-21 07:43:11][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:2000 finished.
+[2025-09-21 07:43:11][notice]End restore plugin.
+[2025-09-21 07:43:11][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:2000 finished.
+[2025-09-21 07:43:11][notice]End restore plugin.
+[2025-09-21 07:43:13][notice]Start restoring plugin.
+[2025-09-21 07:43:13][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:3000
+[2025-09-21 07:43:13][notice]Start restoring plugin.
+[2025-09-21 07:43:13][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:3000
+[2025-09-21 07:43:14][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:3000 finished.
+[2025-09-21 07:43:14][notice]End restore plugin.
+[2025-09-21 07:43:16][notice]Start restoring plugin.
+[2025-09-21 07:43:16][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:4000
+[2025-09-21 07:43:21][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:3000 finished.
+[2025-09-21 07:43:21][notice]End restore plugin.
+[2025-09-21 07:43:23][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:4000 finished.
+[2025-09-21 07:43:23][notice]End restore plugin.
+[2025-09-21 07:43:23][notice]Start restoring plugin.
+[2025-09-21 07:43:23][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:5000
+[2025-09-21 07:43:32][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:5000 finished.
+[2025-09-21 07:43:32][notice]End restore plugin.
+[2025-09-21 07:43:34][notice]Start restoring plugin.
+[2025-09-21 07:43:34][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:6000
+[2025-09-21 07:43:34][notice]Start restoring plugin.
+[2025-09-21 07:43:34][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:6000
+[2025-09-21 07:43:40][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:6000 finished.
+[2025-09-21 07:43:40][notice]End restore plugin.
+[2025-09-21 07:43:40][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:6000 finished.
+[2025-09-21 07:43:40][notice]End restore plugin.
+[2025-09-21 07:43:43][notice]Start restoring plugin.
+[2025-09-21 07:43:43][notice]Start restoring plugin.
+[2025-09-21 07:43:43][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:7000
+[2025-09-21 07:43:43][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:7000
+[2025-09-21 07:43:50][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:7000 finished.
+[2025-09-21 07:43:50][notice]End restore plugin.
+[2025-09-21 07:43:50][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:7000 finished.
+[2025-09-21 07:43:50][notice]End restore plugin.
+[2025-09-21 07:43:53][notice]Start restoring plugin.
+[2025-09-21 07:43:53][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:8000
+[2025-09-21 07:43:53][notice]Start restoring plugin.
+[2025-09-21 07:43:53][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:8000
+[2025-09-21 07:44:01][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:8000 finished.
+[2025-09-21 07:44:01][notice]End restore plugin.
+[2025-09-21 07:44:01][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:8000 finished.
+[2025-09-21 07:44:01][notice]End restore plugin.
+[2025-09-21 07:44:05][notice]Start restoring plugin.
+[2025-09-21 07:44:05][notice]Start restoring plugin.
+[2025-09-21 07:44:05][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:9000
+[2025-09-21 07:44:05][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:9000
+[2025-09-21 07:44:18][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:9000 finished.
+[2025-09-21 07:44:18][notice]End restore plugin.
+[2025-09-21 07:44:18][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:9000 finished.
+[2025-09-21 07:44:18][notice]End restore plugin.
+[2025-09-21 07:44:25][notice]Start restoring plugin.
+[2025-09-21 07:44:25][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:10000
+[2025-09-21 07:44:30][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:10000 finished.
+[2025-09-21 07:44:30][notice]End restore plugin.
+[2025-09-21 07:44:31][notice]Start restoring plugin.
+[2025-09-21 07:44:31][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:11000
+[2025-09-21 07:44:42][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:11000 finished.
+[2025-09-21 07:44:42][notice]End restore plugin.
+[2025-09-21 07:44:45][notice]Start restoring plugin.
+[2025-09-21 07:44:45][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:12000
+[2025-09-21 07:44:45][notice]Start restoring plugin.
+[2025-09-21 07:44:45][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:12000
+[2025-09-21 07:44:53][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:12000 finished.
+[2025-09-21 07:44:53][notice]End restore plugin.
+[2025-09-21 07:44:53][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:12000 finished.
+[2025-09-21 07:44:53][notice]End restore plugin.
+[2025-09-21 07:44:55][notice]Start restoring plugin.
+[2025-09-21 07:44:56][notice]Start restoring plugin.
+[2025-09-21 07:44:56][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:13000
+[2025-09-21 07:44:56][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:13000
+[2025-09-21 07:45:01][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:13000 finished.
+[2025-09-21 07:45:01][notice]End restore plugin.
+[2025-09-21 07:45:01][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:13000 finished.
+[2025-09-21 07:45:01][notice]End restore plugin.
+[2025-09-21 07:45:04][notice]Start restoring plugin.
+[2025-09-21 07:45:04][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:14000
+[2025-09-21 07:45:04][notice]Start restoring plugin.
+[2025-09-21 07:45:04][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:14000
+[2025-09-21 07:45:11][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:14000 finished.
+[2025-09-21 07:45:11][notice]End restore plugin.
+[2025-09-21 07:45:11][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:14000 finished.
+[2025-09-21 07:45:11][notice]End restore plugin.
+[2025-09-21 07:45:14][notice]Start restoring plugin.
+[2025-09-21 07:45:14][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:15000
+[2025-09-21 07:45:14][notice]Start restoring plugin.
+[2025-09-21 07:45:14][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:15000
+[2025-09-21 07:45:20][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:15000 finished.
+[2025-09-21 07:45:20][notice]End restore plugin.
+[2025-09-21 07:45:20][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:15000 finished.
+[2025-09-21 07:45:20][notice]End restore plugin.
+[2025-09-21 07:45:23][notice]Start restoring plugin.
+[2025-09-21 07:45:23][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:16000
+[2025-09-21 07:45:23][notice]Start restoring plugin.
+[2025-09-21 07:45:23][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:16000
+[2025-09-21 07:45:28][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:16000 finished.
+[2025-09-21 07:45:28][notice]End restore plugin.
+[2025-09-21 07:45:28][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:16000 finished.
+[2025-09-21 07:45:28][notice]End restore plugin.
+[2025-09-21 07:45:30][notice]Start restoring plugin.
+[2025-09-21 07:45:30][notice]Start restoring plugin.
+[2025-09-21 07:45:30][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:17000
+[2025-09-21 07:45:30][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:17000
+[2025-09-21 07:45:33][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:17000 finished.
+[2025-09-21 07:45:33][notice]End restore plugin.
+[2025-09-21 07:45:33][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:17000 finished.
+[2025-09-21 07:45:33][notice]End restore plugin.
+[2025-09-21 07:45:36][notice]Start restoring plugin.
+[2025-09-21 07:45:36][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:18000
+[2025-09-21 07:45:36][notice]Start restoring plugin.
+[2025-09-21 07:45:36][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:18000
+[2025-09-21 07:45:37][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:18000 finished.
+[2025-09-21 07:45:37][notice]End restore plugin.
+[2025-09-21 07:45:37][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part001.zip index:18000 finished.
+[2025-09-21 07:45:37][notice]End restore plugin.
+[2025-09-21 07:45:39][notice]Start restoring plugin.
+[2025-09-21 07:45:39][notice]Start restoring plugin.
+[2025-09-21 07:45:39][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_all.part001.zip
+[2025-09-21 07:45:39][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_all.part001.zip
+[2025-09-21 07:45:39][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_all.part001.zip succeeded.
+[2025-09-21 07:45:39][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_all.part001.zip succeeded.
+[2025-09-21 07:45:40][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part002.zip index:0
+[2025-09-21 07:45:40][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part002.zip index:0
+[2025-09-21 07:45:57][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part002.zip index:0 finished.
+[2025-09-21 07:45:57][notice]End restore plugin.
+[2025-09-21 07:45:57][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part002.zip index:0 finished.
+[2025-09-21 07:45:57][notice]End restore plugin.
+[2025-09-21 07:46:01][notice]Start restoring plugin.
+[2025-09-21 07:46:01][notice]Start restoring plugin.
+[2025-09-21 07:46:01][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part002.zip index:1000
+[2025-09-21 07:46:01][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part002.zip index:1000
+[2025-09-21 07:46:10][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part002.zip index:1000 finished.
+[2025-09-21 07:46:10][notice]End restore plugin.
+[2025-09-21 07:46:10][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part002.zip index:1000 finished.
+[2025-09-21 07:46:10][notice]End restore plugin.
+[2025-09-21 07:46:13][notice]Start restoring plugin.
+[2025-09-21 07:46:13][notice]Start restoring plugin.
+[2025-09-21 07:46:13][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part002.zip index:2000
+[2025-09-21 07:46:13][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part002.zip index:2000
+[2025-09-21 07:46:15][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part002.zip index:2000 finished.
+[2025-09-21 07:46:15][notice]End restore plugin.
+[2025-09-21 07:46:15][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_plugin.part002.zip index:2000 finished.
+[2025-09-21 07:46:15][notice]End restore plugin.
+[2025-09-21 07:46:18][notice]Start restoring wp-content.
+[2025-09-21 07:46:18][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_all.part002.zip
+[2025-09-21 07:46:18][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_all.part002.zip succeeded.
+[2025-09-21 07:46:18][notice]Start restoring wp-content.
+[2025-09-21 07:46:18][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_all.part002.zip
+[2025-09-21 07:46:18][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_all.part002.zip succeeded.
+[2025-09-21 07:46:18][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_content.zip index:0
+[2025-09-21 07:46:18][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_content.zip index:0 finished.
+[2025-09-21 07:46:18][notice]End restore wp-content.
+[2025-09-21 07:46:18][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_content.zip index:0
+[2025-09-21 07:46:18][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_content.zip index:0 finished.
+[2025-09-21 07:46:18][notice]End restore wp-content.
+[2025-09-21 07:46:20][notice]Start restoring upload.
+[2025-09-21 07:46:20][notice]Start restoring upload.
+[2025-09-21 07:46:20][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_all.part002.zip
+[2025-09-21 07:46:20][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_all.part002.zip
+[2025-09-21 07:46:23][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_all.part002.zip succeeded.
+[2025-09-21 07:46:23][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_all.part002.zip succeeded.
+[2025-09-21 07:46:23][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_uploads.zip index:0
+[2025-09-21 07:46:23][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_uploads.zip index:0
+[2025-09-21 07:46:25][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_uploads.zip index:0 finished.
+[2025-09-21 07:46:25][notice]End restore upload.
+[2025-09-21 07:46:25][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_uploads.zip index:0 finished.
+[2025-09-21 07:46:25][notice]End restore upload.
+[2025-09-21 07:46:27][notice]Start restoring wp-core.
+[2025-09-21 07:46:27][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_all.part002.zip
+[2025-09-21 07:46:27][notice]Start restoring wp-core.
+[2025-09-21 07:46:27][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_all.part002.zip
+[2025-09-21 07:46:27][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_all.part002.zip succeeded.
+[2025-09-21 07:46:27][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_core.zip
+[2025-09-21 07:46:27][notice]Extracting failed. Error:WPVIVID_PCLZIP_ERR_BAD_FORMAT (-10) : Invalid archive structure
+[2025-09-21 07:46:27][notice]End restore wp-core error:WPVIVID_PCLZIP_ERR_BAD_FORMAT (-10) : Invalid archive structure
+[2025-09-21 07:46:27][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_all.part002.zip succeeded.
+[2025-09-21 07:46:27][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_core.zip
+[2025-09-21 07:46:44][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_core.zip succeeded.
+[2025-09-21 07:46:45][notice]End restore wp-core.
+[2025-09-21 07:46:53][notice]Start restoring databases.
+[2025-09-21 07:46:53][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_all.part001.zip
+[2025-09-21 07:46:53][notice]Start restoring databases.
+[2025-09-21 07:46:53][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_all.part001.zip
+[2025-09-21 07:46:54][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_all.part001.zip finished.
+[2025-09-21 07:46:54][notice]Extracting file:D:\XAMPP\htdocs\WhatNew/wp-content\wpvividbackups\whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_db.zip
+[2025-09-21 07:46:54][notice]Extracting file:whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_all.part001.zip finished.
+[2025-09-21 07:46:54][notice]Extracting file:D:\XAMPP\htdocs\WhatNew/wp-content\wpvividbackups\whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_db.zip
+[2025-09-21 07:46:56][notice]Extracting file:D:\XAMPP\htdocs\WhatNew/wp-content\wpvividbackups\whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_db.zip finished.
+[2025-09-21 07:46:56][notice]Extracting file:D:\XAMPP\htdocs\WhatNew/wp-content\wpvividbackups\whatnew.live_wpvivid-503d01095aeb3_2025-09-12-02-49_backup_db.zip finished.
+[2025-09-21 07:46:56][notice]End restore databases.
+[2025-09-21 07:46:56][notice]End restore databases.
+[2025-09-21 07:46:58][notice]Start restoring databases.
+[2025-09-21 07:46:58][notice]Start restoring sql file offset:0
+[2025-09-21 07:46:58][notice]The test to drop table succeeds.
+[2025-09-21 07:46:58][notice]Drop table if exist tmp11e4e1_frmt_form_reports
+[2025-09-21 07:46:58][notice]Creating table tmp11e4e1_frmt_form_reports
+[2025-09-21 07:46:58][notice]Drop table if exist tmp11e4e1_mainwp_wpvivid
+[2025-09-21 07:46:58][notice]Start restoring databases.
+[2025-09-21 07:46:58][notice]Start restoring sql file offset:2529
+[2025-09-21 07:46:58][notice]Creating table tmp11e4e1_mainwp_wpvivid
+[2025-09-21 07:46:58][notice]The test to drop table succeeds.
+[2025-09-21 07:46:58][notice]Drop table if exist tmp11e4e1_mainwp_wpvivid_global
+[2025-09-21 07:46:58][notice]Drop table if exist tmp11e4e1_mainwp_wpvivid
+[2025-09-21 07:46:58][notice]Creating table tmp11e4e1_mainwp_wpvivid_global
+[2025-09-21 07:46:58][notice]Creating table tmp11e4e1_mainwp_wpvivid
+[2025-09-21 07:46:58][notice]Drop table if exist tmp11e4e1_mainwp_wpvivid_global_options
+[2025-09-21 07:46:58][notice]Creating table tmp11e4e1_mainwp_wpvivid_global_options
+[2025-09-21 07:46:58][notice]Drop table if exist tmp11e4e1_mainwp_wpvivid_global
+[2025-09-21 07:46:58][notice]Drop table if exist tmp11e4e1_mainwp_wpvividmeta
+[2025-09-21 07:46:58][notice]Creating table tmp11e4e1_mainwp_wpvivid_global
+[2025-09-21 07:46:58][notice]Creating table tmp11e4e1_mainwp_wpvividmeta
+[2025-09-21 07:46:58][notice]Drop table if exist tmp11e4e1_mainwp_wpvivid_global_options
+[2025-09-21 07:46:58][notice]Drop table if exist tmp11e4e1_wpfm_backup
+[2025-09-21 07:46:58][notice]Creating table tmp11e4e1_mainwp_wpvivid_global_options
+[2025-09-21 07:46:58][notice]Creating table tmp11e4e1_wpfm_backup
+[2025-09-21 07:46:58][notice]Drop table if exist tmp11e4e1_mainwp_wpvividmeta
+[2025-09-21 07:46:58][notice]Drop table if exist tmp11e4e1_wpforms_logs
+[2025-09-21 07:46:58][notice]Creating table tmp11e4e1_mainwp_wpvividmeta
+[2025-09-21 07:46:58][notice]Creating table tmp11e4e1_wpforms_logs
+[2025-09-21 07:46:58][notice]Drop table if exist tmp11e4e1_wpfm_backup
+[2025-09-21 07:46:58][notice]Drop table if exist tmp11e4e1_wpforms_tasks_meta
+[2025-09-21 07:46:58][notice]Creating table tmp11e4e1_wpfm_backup
+[2025-09-21 07:46:58][notice]Creating table tmp11e4e1_wpforms_tasks_meta
+[2025-09-21 07:46:58][notice]Drop table if exist tmp11e4e1_wpforms_logs
+[2025-09-21 07:46:58][notice]Creating table tmp11e4e1_wpforms_logs
+[2025-09-21 07:46:58][notice]Drop table if exist tmp11e4e1_wpmailsmtp_debug_events
+[2025-09-21 07:46:58][notice]Drop table if exist tmp11e4e1_wpforms_tasks_meta
+[2025-09-21 07:46:58][notice]Creating table tmp11e4e1_wpforms_tasks_meta
+ents
+[2025-09-21 07:46:58][notice]Drop table if exist tmp11e4e1_wpmailsmtp_tasks_meta
+[2025-09-21 07:46:58][notice]Creating table tmp11e4e1_wpmailsmtp_tasks_meta
+[2025-09-21 07:46:58][notice]Drop table if exist tmp11e4e1_wpmailsmtp_debug_events
+[2025-09-21 07:46:58][notice]Creating table tmp11e4e1_wpmailsmtp_debug_events
+[2025-09-21 07:46:58][notice]Drop table if exist tmp11e4e1_actionscheduler_claims
+[2025-09-21 07:46:58][notice]Creating table tmp11e4e1_actionscheduler_claims
+[2025-09-21 07:46:58][notice]Drop table if exist tmp11e4e1_wpmailsmtp_tasks_meta
+[2025-09-21 07:46:58][notice]Creating table tmp11e4e1_wpmailsmtp_tasks_meta
+[2025-09-21 07:46:58][notice]Drop table if exist tmp11e4e1_actionscheduler_groups
+[2025-09-21 07:46:58][notice]Creating table tmp11e4e1_actionscheduler_groups
+[2025-09-21 07:46:58][notice]Drop table if exist tmp11e4e1_actionscheduler_claims
+[2025-09-21 07:46:58][notice]Drop table if exist tmp11e4e1_e_events
+[2025-09-21 07:46:58][notice]Creating table tmp11e4e1_actionscheduler_claims
+[2025-09-21 07:46:58][notice]Creating table tmp11e4e1_e_events
+[2025-09-21 07:46:58][notice]Drop table if exist tmp11e4e1_actionscheduler_groups
+[2025-09-21 07:46:58][notice]Drop table if exist tmp11e4e1_links
+[2025-09-21 07:46:58][notice]Creating table tmp11e4e1_links
+[2025-09-21 07:46:58][notice]Creating table tmp11e4e1_actionscheduler_groups
+[2025-09-21 07:46:58][notice]Drop table if exist tmp11e4e1_presto_player_audio_presets
+[2025-09-21 07:46:59][notice]Creating table tmp11e4e1_presto_player_audio_presets
+[2025-09-21 07:46:59][notice]Drop table if exist tmp11e4e1_e_events
+[2025-09-21 07:46:59][notice]Creating table tmp11e4e1_e_events
+[2025-09-21 07:46:59][notice]Drop table if exist tmp11e4e1_presto_player_email_collection
+[2025-09-21 07:46:59][notice]Drop table if exist tmp11e4e1_links
+[2025-09-21 07:46:59][notice]Creating table tmp11e4e1_presto_player_email_collection
+[2025-09-21 07:46:59][notice]Creating table tmp11e4e1_links
+[2025-09-21 07:46:59][notice]Drop table if exist tmp11e4e1_presto_player_presets
+[2025-09-21 07:46:59][notice]Drop table if exist tmp11e4e1_presto_player_audio_presets
+[2025-09-21 07:46:59][notice]Creating table tmp11e4e1_presto_player_presets
+[2025-09-21 07:46:59][notice]Creating table tmp11e4e1_presto_player_audio_presets
+[2025-09-21 07:46:59][notice]Drop table if exist tmp11e4e1_presto_player_webhooks
+[2025-09-21 07:46:59][notice]Drop table if exist tmp11e4e1_presto_player_email_collection
+[2025-09-21 07:46:59][notice]Creating table tmp11e4e1_presto_player_webhooks
+[2025-09-21 07:46:59][notice]Creating table tmp11e4e1_presto_player_email_collection
+[2025-09-21 07:46:59][notice]Drop table if exist tmp11e4e1_site_mail_logs
+[2025-09-21 07:46:59][notice]Drop table if exist tmp11e4e1_presto_player_presets
+[2025-09-21 07:46:59][notice]Creating table tmp11e4e1_site_mail_logs
+[2025-09-21 07:46:59][notice]Creating table tmp11e4e1_presto_player_presets
+[2025-09-21 07:46:59][notice]Drop table if exist tmp11e4e1_site_mail_statuses
+[2025-09-21 07:46:59][notice]Creating table tmp11e4e1_site_mail_statuses
+[2025-09-21 07:46:59][notice]Drop table if exist tmp11e4e1_presto_player_webhooks
+[2025-09-21 07:46:59][notice]Drop table if exist tmp11e4e1_site_mail_suppressions
+[2025-09-21 07:46:59][notice]Creating table tmp11e4e1_presto_player_webhooks
+[2025-09-21 07:46:59][notice]Creating table tmp11e4e1_site_mail_suppressions
+[2025-09-21 07:46:59][notice]Drop table if exist tmp11e4e1_site_mail_logs
+[2025-09-21 07:46:59][notice]Drop table if exist tmp11e4e1_term_relationships
+[2025-09-21 07:46:59][notice]Creating table tmp11e4e1_site_mail_logs
+ips
+[2025-09-21 07:46:59][notice]Drop table if exist tmp11e4e1_site_mail_statuses
+[2025-09-21 07:46:59][notice]Creating table tmp11e4e1_site_mail_statuses
+[2025-09-21 07:46:59][notice]Drop table if exist tmp11e4e1_site_mail_suppressions
+[2025-09-21 07:46:59][notice]Creating table tmp11e4e1_site_mail_suppressions
+[2025-09-21 07:46:59][notice]Drop table if exist tmp11e4e1_term_relationships
+[2025-09-21 07:46:59][notice]Drop table if exist tmp11e4e1_tm_tasks
+[2025-09-21 07:46:59][notice]Creating table tmp11e4e1_term_relationships
+[2025-09-21 07:46:59][notice]Creating table tmp11e4e1_tm_tasks
+[2025-09-21 07:46:59][notice]Drop table if exist tmp11e4e1_commentmeta
+[2025-09-21 07:46:59][notice]Creating table tmp11e4e1_commentmeta
+[2025-09-21 07:46:59][notice]Drop table if exist tmp11e4e1_e_submissions_values
+[2025-09-21 07:46:59][notice]Creating table tmp11e4e1_e_submissions_values
+[2025-09-21 07:46:59][notice]Drop table if exist tmp11e4e1_tm_tasks
+[2025-09-21 07:46:59][notice]Drop table if exist tmp11e4e1_term_taxonomy
+[2025-09-21 07:46:59][notice]Creating table tmp11e4e1_tm_tasks
+[2025-09-21 07:46:59][notice]Creating table tmp11e4e1_term_taxonomy
+[2025-09-21 07:46:59][notice]Drop table if exist tmp11e4e1_commentmeta
+[2025-09-21 07:46:59][notice]Creating table tmp11e4e1_commentmeta
+[2025-09-21 07:46:59][notice]Drop table if exist tmp11e4e1_e_submissions_values
+[2025-09-21 07:46:59][notice]Drop table if exist tmp11e4e1_termmeta
+[2025-09-21 07:47:00][notice]Creating table tmp11e4e1_termmeta
+[2025-09-21 07:47:00][notice]Creating table tmp11e4e1_e_submissions_values
+[2025-09-21 07:47:00][notice]Drop table if exist tmp11e4e1_terms
+[2025-09-21 07:47:00][notice]Creating table tmp11e4e1_terms
+[2025-09-21 07:47:00][notice]Drop table if exist tmp11e4e1_term_taxonomy
+[2025-09-21 07:47:00][notice]Creating table tmp11e4e1_term_taxonomy
+[2025-09-21 07:47:00][notice]Drop table if exist tmp11e4e1_tm_taskmeta
+[2025-09-21 07:47:00][notice]Creating table tmp11e4e1_tm_taskmeta
+[2025-09-21 07:47:00][notice]Drop table if exist tmp11e4e1_usermeta
+[2025-09-21 07:47:00][notice]Creating table tmp11e4e1_usermeta
+[2025-09-21 07:47:00][notice]Drop table if exist tmp11e4e1_termmeta
+[2025-09-21 07:47:00][notice]Creating table tmp11e4e1_termmeta
+[2025-09-21 07:47:00][notice]Drop table if exist tmp11e4e1_terms
+[2025-09-21 07:47:00][notice]Creating table tmp11e4e1_terms
+[2025-09-21 07:47:00][notice]Drop table if exist tmp11e4e1_e_notes_users_relations
+[2025-09-21 07:47:00][notice]Creating table tmp11e4e1_e_notes_users_relations
+[2025-09-21 07:47:00][notice]Drop table if exist tmp11e4e1_tm_taskmeta
+[2025-09-21 07:47:00][notice]Drop table if exist tmp11e4e1_frmt_form_entry
+[2025-09-21 07:47:00][notice]Creating table tmp11e4e1_tm_taskmeta
+try
+[2025-09-21 07:47:00][notice]Drop table if exist tmp11e4e1_usermeta
+[2025-09-21 07:47:00][notice]Drop table if exist tmp11e4e1_frmt_form_entry_meta
+[2025-09-21 07:47:00][notice]Creating table tmp11e4e1_frmt_form_entry_meta
+[2025-09-21 07:47:00][notice]Drop table if exist tmp11e4e1_users
+[2025-09-21 07:47:00][notice]Creating table tmp11e4e1_users
+[2025-09-21 07:47:00][notice]Drop table if exist tmp11e4e1_wpforms_payment_meta
+[2025-09-21 07:47:00][notice]Creating table tmp11e4e1_wpforms_payment_meta
+[2025-09-21 07:47:00][notice]Drop table if exist tmp11e4e1_wpo_404_detector
+[2025-09-21 07:47:00][notice]Creating table tmp11e4e1_wpo_404_detector
+[2025-09-21 07:47:00][notice]Drop table if exist tmp11e4e1_frmt_form_views
+[2025-09-21 07:47:00][notice]Creating table tmp11e4e1_frmt_form_views
+[2025-09-21 07:47:00][notice]Creating table tmp11e4e1_usermeta
+[2025-09-21 07:47:00][notice]Drop table if exist tmp11e4e1_presto_player_videos
+[2025-09-21 07:47:00][notice]Creating table tmp11e4e1_presto_player_videos
+[2025-09-21 07:47:00][notice]Drop table if exist tmp11e4e1_comments
+[2025-09-21 07:47:00][notice]Creating table tmp11e4e1_comments
+[2025-09-21 07:47:00][notice]Drop table if exist tmp11e4e1_e_notes_users_relations
+[2025-09-21 07:47:00][notice]Drop table if exist tmp11e4e1_presto_player_visits
+[2025-09-21 07:47:01][notice]Creating table tmp11e4e1_e_notes_users_relations
+[2025-09-21 07:47:01][notice]Creating table tmp11e4e1_presto_player_visits
+[2025-09-21 07:47:01][notice]Drop table if exist tmp11e4e1_frmt_form_entry
+[2025-09-21 07:47:01][notice]Drop table if exist tmp11e4e1_actionscheduler_logs
+[2025-09-21 07:47:01][notice]Creating table tmp11e4e1_frmt_form_entry
+logs
+[2025-09-21 07:47:01][notice]Drop table if exist tmp11e4e1_frmt_form_entry_meta
+[2025-09-21 07:47:01][notice]Creating table tmp11e4e1_frmt_form_entry_meta
+[2025-09-21 07:47:01][notice]Drop table if exist tmp11e4e1_users
+[2025-09-21 07:47:01][notice]Creating table tmp11e4e1_users
+[2025-09-21 07:47:01][notice]Drop table if exist tmp11e4e1_wpforms_payment_meta
+[2025-09-21 07:47:01][notice]Creating table tmp11e4e1_wpforms_payment_meta
+[2025-09-21 07:47:01][notice]Drop table if exist tmp11e4e1_wpo_404_detector
+[2025-09-21 07:47:01][notice]Creating table tmp11e4e1_wpo_404_detector
+[2025-09-21 07:47:01][notice]Drop table if exist tmp11e4e1_frmt_form_views
+[2025-09-21 07:47:01][notice]Creating table tmp11e4e1_frmt_form_views
+[2025-09-21 07:47:01][notice]Drop table if exist tmp11e4e1_presto_player_videos
+[2025-09-21 07:47:01][notice]Creating table tmp11e4e1_presto_player_videos
+[2025-09-21 07:47:01][notice]Drop table if exist tmp11e4e1_comments
+[2025-09-21 07:47:01][notice]Creating table tmp11e4e1_comments
+[2025-09-21 07:47:01][notice]Drop table if exist tmp11e4e1_presto_player_visits
+[2025-09-21 07:47:01][notice]Creating table tmp11e4e1_presto_player_visits
+[2025-09-21 07:47:01][notice]Drop table if exist tmp11e4e1_actionscheduler_logs
+[2025-09-21 07:47:01][notice]Creating table tmp11e4e1_actionscheduler_logs
+[2025-09-21 07:47:02][notice]Drop table if exist tmp11e4e1_e_submissions_actions_log
+[2025-09-21 07:47:02][notice]Drop table if exist tmp11e4e1_e_submissions_actions_log
+[2025-09-21 07:47:02][notice]Creating table tmp11e4e1_e_submissions_actions_log
+[2025-09-21 07:47:02][notice]Creating table tmp11e4e1_e_submissions_actions_log
+[2025-09-21 07:47:02][notice]Drop table if exist tmp11e4e1_wpforms_payments
+[2025-09-21 07:47:02][notice]Drop table if exist tmp11e4e1_wpforms_payments
+[2025-09-21 07:47:02][notice]Creating table tmp11e4e1_wpforms_payments
+[2025-09-21 07:47:02][notice]Creating table tmp11e4e1_wpforms_payments
+[2025-09-21 07:47:02][notice]Drop table if exist tmp11e4e1_e_notes
+[2025-09-21 07:47:02][notice]Drop table if exist tmp11e4e1_e_notes
+[2025-09-21 07:47:02][notice]Creating table tmp11e4e1_e_notes
+[2025-09-21 07:47:02][notice]Creating table tmp11e4e1_e_notes
+[2025-09-21 07:47:02][notice]Drop table if exist tmp11e4e1_e_submissions
+[2025-09-21 07:47:02][notice]Drop table if exist tmp11e4e1_e_submissions
+[2025-09-21 07:47:02][notice]Creating table tmp11e4e1_e_submissions
+[2025-09-21 07:47:02][notice]Creating table tmp11e4e1_e_submissions
+[2025-09-21 07:47:02][notice]Drop table if exist tmp11e4e1_actionscheduler_actions
+[2025-09-21 07:47:02][notice]Drop table if exist tmp11e4e1_actionscheduler_actions
+[2025-09-21 07:47:03][notice]Creating table tmp11e4e1_actionscheduler_actions
+[2025-09-21 07:47:03][notice]Creating table tmp11e4e1_actionscheduler_actions
+[2025-09-21 07:47:03][notice]Drop table if exist tmp11e4e1_options
+[2025-09-21 07:47:03][notice]Drop table if exist tmp11e4e1_options
+[2025-09-21 07:47:03][notice]Creating table tmp11e4e1_options
+[2025-09-21 07:47:03][notice]Creating table tmp11e4e1_options
+[2025-09-21 07:47:04][notice]Drop table if exist tmp11e4e1_posts
+[2025-09-21 07:47:04][notice]Drop table if exist tmp11e4e1_posts
+[2025-09-21 07:47:04][notice]Creating table tmp11e4e1_posts
+[2025-09-21 07:47:04][notice]Creating table tmp11e4e1_posts
+[2025-09-21 07:47:05][notice]Reading sql file completed offset:5248306
+[2025-09-21 07:47:05][notice]End restore databases.
+[2025-09-21 07:47:05][notice]Reading sql file completed offset:5248306
+[2025-09-21 07:47:05][notice]End restore databases.
+[2025-09-21 07:47:07][notice]Start restoring databases.
+[2025-09-21 07:47:07][notice]Start restoring sql file offset:5248306
+[2025-09-21 07:47:07][notice]The test to drop table succeeds.
+[2025-09-21 07:47:07][notice]Start restoring databases.
+[2025-09-21 07:47:07][notice]Start restoring sql file offset:5248306
+[2025-09-21 07:47:07][notice]The test to drop table succeeds.
+[2025-09-21 07:47:07][notice]Reading sql file completed offset:10492540
+[2025-09-21 07:47:07][notice]End restore databases.
+[2025-09-21 07:47:08][notice]Reading sql file completed offset:10492540
+[2025-09-21 07:47:08][notice]End restore databases.
+[2025-09-21 07:47:10][notice]Start restoring databases.
+[2025-09-21 07:47:10][notice]Start restoring sql file offset:10492540
+[2025-09-21 07:47:10][notice]The test to drop table succeeds.
+[2025-09-21 07:47:10][notice]Reading sql file completed offset:15760069
+[2025-09-21 07:47:10][notice]End restore databases.
+[2025-09-21 07:47:12][notice]Start restoring databases.
+[2025-09-21 07:47:12][notice]Start restoring sql file offset:15760069
+[2025-09-21 07:47:12][notice]The test to drop table succeeds.
+[2025-09-21 07:47:13][notice]Drop table if exist tmp11e4e1_postmeta
+[2025-09-21 07:47:13][notice]Creating table tmp11e4e1_postmeta
+[2025-09-21 07:47:13][notice]Start restoring databases.
+[2025-09-21 07:47:13][notice]Start restoring sql file offset:19995636
+[2025-09-21 07:47:13][notice]The test to drop table succeeds.
+[2025-09-21 07:47:14][notice]Reading sql file completed offset:25306064
+[2025-09-21 07:47:14][notice]End restore databases.
+[2025-09-21 07:47:14][notice]Reading sql file completed offset:21047942
+[2025-09-21 07:47:14][notice]End restore databases.
+[2025-09-21 07:47:16][notice]Start restoring databases.
+[2025-09-21 07:47:16][notice]Start restoring sql file offset:21047942
+[2025-09-21 07:47:16][notice]The test to drop table succeeds.
+[2025-09-21 07:47:16][notice]Start restoring databases.
+[2025-09-21 07:47:16][notice]Start restoring sql file offset:21047942
+[2025-09-21 07:47:16][notice]The test to drop table succeeds.
+[2025-09-21 07:47:17][notice]Reading sql file completed offset:26375110
+[2025-09-21 07:47:17][notice]End restore databases.
+[2025-09-21 07:47:17][notice]Reading sql file completed offset:26375110
+[2025-09-21 07:47:17][notice]End restore databases.
+[2025-09-21 07:47:19][notice]Start restoring databases.
+[2025-09-21 07:47:19][notice]Start restoring sql file offset:26375110
+[2025-09-21 07:47:19][notice]The test to drop table succeeds.
+[2025-09-21 07:47:20][notice]Reading sql file completed offset:31799215
+[2025-09-21 07:47:20][notice]End restore databases.
+[2025-09-21 07:47:20][notice]Start restoring databases.
+[2025-09-21 07:47:20][notice]Start restoring sql file offset:26375110
+[2025-09-21 07:47:20][notice]The test to drop table succeeds.
+[2025-09-21 07:47:21][notice]Reading sql file completed offset:31799215
+[2025-09-21 07:47:21][notice]End restore databases.
+[2025-09-21 07:47:22][notice]Start restoring databases.
+[2025-09-21 07:47:22][notice]Start restoring sql file offset:31799215
+[2025-09-21 07:47:22][notice]The test to drop table succeeds.
+[2025-09-21 07:47:22][notice]Reading sql file completed offset:37209136
+[2025-09-21 07:47:22][notice]End restore databases.
+[2025-09-21 07:47:25][notice]Start restoring databases.
+[2025-09-21 07:47:25][notice]Start restoring sql file offset:37209136
+[2025-09-21 07:47:25][notice]The test to drop table succeeds.
+[2025-09-21 07:47:25][notice]Reading sql file completed offset:42461263
+[2025-09-21 07:47:25][notice]End restore databases.
+[2025-09-21 07:47:26][notice]Start restoring databases.
+[2025-09-21 07:47:26][notice]Start restoring sql file offset:42461263
+[2025-09-21 07:47:26][notice]The test to drop table succeeds.
+[2025-09-21 07:47:26][notice]Reading sql file completed offset:47714913
+[2025-09-21 07:47:26][notice]End restore databases.
+[2025-09-21 07:47:27][notice]Start restoring databases.
+[2025-09-21 07:47:27][notice]Start restoring sql file offset:47714913
+[2025-09-21 07:47:27][notice]The test to drop table succeeds.
+[2025-09-21 07:47:27][notice]Reading sql file completed offset:52974466
+[2025-09-21 07:47:27][notice]End restore databases.
+[2025-09-21 07:47:28][notice]Start restoring databases.
+[2025-09-21 07:47:28][notice]Start restoring sql file offset:52974466
+[2025-09-21 07:47:28][notice]The test to drop table succeeds.
+[2025-09-21 07:47:28][notice]Reading sql file completed offset:58231868
+[2025-09-21 07:47:28][notice]End restore databases.
+[2025-09-21 07:47:30][notice]Start restoring databases.
+[2025-09-21 07:47:30][notice]Start restoring sql file offset:58231868
+[2025-09-21 07:47:30][notice]The test to drop table succeeds.
+[2025-09-21 07:47:30][notice]Reading sql file completed offset:63509064
+[2025-09-21 07:47:30][notice]End restore databases.
+[2025-09-21 07:47:31][notice]Start restoring databases.
+[2025-09-21 07:47:31][notice]Start restoring sql file offset:63509064
+[2025-09-21 07:47:31][notice]The test to drop table succeeds.
+[2025-09-21 07:47:31][notice]Reading sql file completed offset:68781841
+[2025-09-21 07:47:31][notice]End restore databases.
+[2025-09-21 07:47:32][notice]Start restoring databases.
+[2025-09-21 07:47:32][notice]Start restoring sql file offset:68781841
+[2025-09-21 07:47:32][notice]The test to drop table succeeds.
+[2025-09-21 07:47:33][notice]Reading sql file completed offset:74043625
+[2025-09-21 07:47:33][notice]End restore databases.
+[2025-09-21 07:47:33][notice]Start restoring databases.
+[2025-09-21 07:47:33][notice]Start restoring sql file offset:74043625
+[2025-09-21 07:47:33][notice]The test to drop table succeeds.
+[2025-09-21 07:47:34][notice]Reading sql file completed offset:79316916
+[2025-09-21 07:47:34][notice]End restore databases.
+[2025-09-21 07:47:35][notice]Start restoring databases.
+[2025-09-21 07:47:35][notice]Start restoring sql file offset:79316916
+[2025-09-21 07:47:35][notice]The test to drop table succeeds.
+[2025-09-21 07:47:35][notice]Reading sql file completed offset:84676323
+[2025-09-21 07:47:35][notice]End restore databases.
+[2025-09-21 07:47:36][notice]Start restoring databases.
+[2025-09-21 07:47:36][notice]Start restoring sql file offset:84676323
+[2025-09-21 07:47:36][notice]The test to drop table succeeds.
+[2025-09-21 07:47:37][notice]Reading sql file completed offset:89967003
+[2025-09-21 07:47:37][notice]End restore databases.
+[2025-09-21 07:47:38][notice]Start restoring databases.
+[2025-09-21 07:47:38][notice]Start restoring sql file offset:89967003
+[2025-09-21 07:47:38][notice]The test to drop table succeeds.
+[2025-09-21 07:47:38][notice]Reading sql file completed offset:95236671
+[2025-09-21 07:47:38][notice]End restore databases.
+[2025-09-21 07:47:39][notice]Start restoring databases.
+[2025-09-21 07:47:39][notice]Start restoring sql file offset:95236671
+[2025-09-21 07:47:39][notice]The test to drop table succeeds.
+[2025-09-21 07:47:39][notice]Reading sql file completed offset:100570212
+[2025-09-21 07:47:39][notice]End restore databases.
+[2025-09-21 07:47:40][notice]Start restoring databases.
+[2025-09-21 07:47:40][notice]Start restoring sql file offset:100570212
+[2025-09-21 07:47:40][notice]The test to drop table succeeds.
+[2025-09-21 07:47:41][notice]Reading sql file completed offset:105889285
+[2025-09-21 07:47:41][notice]End restore databases.
+[2025-09-21 07:47:42][notice]Start restoring databases.
+[2025-09-21 07:47:42][notice]Start restoring sql file offset:105889285
+[2025-09-21 07:47:42][notice]The test to drop table succeeds.
+[2025-09-21 07:47:42][notice]Reading sql file completed offset:111159673
+[2025-09-21 07:47:42][notice]End restore databases.
+[2025-09-21 07:47:43][notice]Start restoring databases.
+[2025-09-21 07:47:43][notice]Start restoring sql file offset:111159673
+[2025-09-21 07:47:43][notice]The test to drop table succeeds.
+[2025-09-21 07:47:44][notice]Reading sql file completed offset:116444923
+[2025-09-21 07:47:44][notice]End restore databases.
+[2025-09-21 07:47:45][notice]Start restoring databases.
+[2025-09-21 07:47:45][notice]Start restoring sql file offset:116444923
+[2025-09-21 07:47:45][notice]The test to drop table succeeds.
+[2025-09-21 07:47:45][notice]Reading sql file completed offset:121689103
+[2025-09-21 07:47:45][notice]End restore databases.
+[2025-09-21 07:47:46][notice]Start restoring databases.
+[2025-09-21 07:47:46][notice]Start restoring sql file offset:121689103
+[2025-09-21 07:47:46][notice]The test to drop table succeeds.
+[2025-09-21 07:47:46][notice]Reading sql file completed offset:127014485
+[2025-09-21 07:47:46][notice]End restore databases.
+[2025-09-21 07:47:47][notice]Start restoring databases.
+[2025-09-21 07:47:47][notice]Start restoring sql file offset:127014485
+[2025-09-21 07:47:47][notice]The test to drop table succeeds.
+[2025-09-21 07:47:48][notice]Reading sql file completed offset:132265312
+[2025-09-21 07:47:48][notice]End restore databases.
+[2025-09-21 07:47:49][notice]Start restoring databases.
+[2025-09-21 07:47:49][notice]Start restoring sql file offset:132265312
+[2025-09-21 07:47:49][notice]The test to drop table succeeds.
+[2025-09-21 07:47:49][notice]Start replacing table tmp11e4e1_frmt_form_reports offset:0
+[2025-09-21 07:47:49][notice]
+[2025-09-21 07:47:49][notice]Counting of rows in tmp11e4e1_frmt_form_reports: 1
+[2025-09-21 07:47:49][notice]Replacing the row in 0 line.
+[2025-09-21 07:47:49][notice]Replacing row completed. Current row:5000
+[2025-09-21 07:47:49][notice]{"result":"success","replace_row":5000,"max_replace_row":10000,"current_replace_table_finish":true,"last_msg":"Importing sql file table: tmp11e4e1_frmt_form_reports Replaced row: 0\/1;"}
+[2025-09-21 07:47:49][notice]End restore databases.
+[2025-09-21 07:47:50][notice]Start restoring databases.
+[2025-09-21 07:47:50][notice]Start replacing table tmp11e4e1_mainwp_wpvivid offset:0
+[2025-09-21 07:47:50][notice]
+[2025-09-21 07:47:50][notice]Counting of rows in tmp11e4e1_mainwp_wpvivid: 0
+[2025-09-21 07:47:50][notice]End restore databases.
+[2025-09-21 07:47:51][notice]Start restoring databases.
+[2025-09-21 07:47:51][notice]Start replacing table tmp11e4e1_mainwp_wpvivid_global offset:0
+[2025-09-21 07:47:51][notice]
+[2025-09-21 07:47:51][notice]Counting of rows in tmp11e4e1_mainwp_wpvivid_global: 0
+[2025-09-21 07:47:51][notice]End restore databases.
+[2025-09-21 07:47:52][notice]Start restoring databases.
+[2025-09-21 07:47:52][notice]Start replacing table tmp11e4e1_mainwp_wpvivid_global_options offset:0
+[2025-09-21 07:47:52][notice]
+[2025-09-21 07:47:52][notice]Counting of rows in tmp11e4e1_mainwp_wpvivid_global_options: 1
+[2025-09-21 07:47:52][notice]Replacing the row in 0 line.
+[2025-09-21 07:47:52][notice]Replacing row completed. Current row:5000
+[2025-09-21 07:47:52][notice]{"result":"success","replace_row":5000,"max_replace_row":10000,"current_replace_table_finish":true,"last_msg":"Importing sql file table: tmp11e4e1_mainwp_wpvivid_global_options Replaced row: 0\/1;"}
+[2025-09-21 07:47:52][notice]End restore databases.
+[2025-09-21 07:47:53][notice]Start restoring databases.
+[2025-09-21 07:47:53][notice]Start replacing table tmp11e4e1_mainwp_wpvividmeta offset:0
+[2025-09-21 07:47:53][notice]
+[2025-09-21 07:47:53][notice]Counting of rows in tmp11e4e1_mainwp_wpvividmeta: 0
+[2025-09-21 07:47:53][notice]End restore databases.
+[2025-09-21 07:47:55][notice]Start restoring databases.
+[2025-09-21 07:47:55][notice]Start replacing table tmp11e4e1_wpfm_backup offset:0
+[2025-09-21 07:47:55][notice]
+[2025-09-21 07:47:55][notice]Counting of rows in tmp11e4e1_wpfm_backup: 0
+[2025-09-21 07:47:55][notice]End restore databases.
+[2025-09-21 07:47:56][notice]Start restoring databases.
+[2025-09-21 07:47:56][notice]Start replacing table tmp11e4e1_wpforms_logs offset:0
+[2025-09-21 07:47:56][notice]
+[2025-09-21 07:47:56][notice]Counting of rows in tmp11e4e1_wpforms_logs: 0
+[2025-09-21 07:47:56][notice]End restore databases.
+[2025-09-21 07:47:57][notice]Start restoring databases.
+[2025-09-21 07:47:57][notice]Start replacing table tmp11e4e1_wpforms_tasks_meta offset:0
+[2025-09-21 07:47:57][notice]
+[2025-09-21 07:47:57][notice]Counting of rows in tmp11e4e1_wpforms_tasks_meta: 15
+[2025-09-21 07:47:57][notice]Replacing the row in 0 line.
+[2025-09-21 07:47:57][notice]Replacing row completed. Current row:5000
+[2025-09-21 07:47:57][notice]{"result":"success","replace_row":5000,"max_replace_row":10000,"current_replace_table_finish":true,"last_msg":"Importing sql file table: tmp11e4e1_wpforms_tasks_meta Replaced row: 0\/15;"}
+[2025-09-21 07:47:57][notice]End restore databases.
+[2025-09-21 07:47:58][notice]Start restoring databases.
+[2025-09-21 07:47:58][notice]Start replacing table tmp11e4e1_wpmailsmtp_debug_events offset:0
+[2025-09-21 07:47:58][notice]
+[2025-09-21 07:47:58][notice]Counting of rows in tmp11e4e1_wpmailsmtp_debug_events: 0
+[2025-09-21 07:47:58][notice]End restore databases.
+[2025-09-21 07:47:59][notice]Start restoring databases.
+[2025-09-21 07:47:59][notice]Start replacing table tmp11e4e1_wpmailsmtp_tasks_meta offset:0
+[2025-09-21 07:47:59][notice]
+[2025-09-21 07:47:59][notice]Counting of rows in tmp11e4e1_wpmailsmtp_tasks_meta: 5
+[2025-09-21 07:47:59][notice]Replacing the row in 0 line.
+[2025-09-21 07:47:59][notice]Replacing row completed. Current row:5000
+[2025-09-21 07:47:59][notice]{"result":"success","replace_row":5000,"max_replace_row":10000,"current_replace_table_finish":true,"last_msg":"Importing sql file table: tmp11e4e1_wpmailsmtp_tasks_meta Replaced row: 0\/5;"}
+[2025-09-21 07:47:59][notice]End restore databases.
+[2025-09-21 07:48:00][notice]Start restoring databases.
+[2025-09-21 07:48:00][notice]Start replacing table tmp11e4e1_actionscheduler_claims offset:0
+[2025-09-21 07:48:00][notice]
+[2025-09-21 07:48:00][notice]Counting of rows in tmp11e4e1_actionscheduler_claims: 0
+[2025-09-21 07:48:00][notice]End restore databases.
+[2025-09-21 07:48:02][notice]Start restoring databases.
+[2025-09-21 07:48:02][notice]Start replacing table tmp11e4e1_actionscheduler_groups offset:0
+[2025-09-21 07:48:02][notice]
+[2025-09-21 07:48:02][notice]Counting of rows in tmp11e4e1_actionscheduler_groups: 5
+[2025-09-21 07:48:02][notice]Replacing the row in 0 line.
+[2025-09-21 07:48:02][notice]Replacing row completed. Current row:5000
+[2025-09-21 07:48:02][notice]{"result":"success","replace_row":5000,"max_replace_row":10000,"current_replace_table_finish":true,"last_msg":"Importing sql file table: tmp11e4e1_actionscheduler_groups Replaced row: 0\/5;"}
+[2025-09-21 07:48:02][notice]End restore databases.
+[2025-09-21 07:48:03][notice]Start restoring databases.
+[2025-09-21 07:48:03][notice]Start replacing table tmp11e4e1_e_events offset:0
+[2025-09-21 07:48:03][notice]
+[2025-09-21 07:48:03][notice]Counting of rows in tmp11e4e1_e_events: 0
+[2025-09-21 07:48:03][notice]End restore databases.
+[2025-09-21 07:48:04][notice]Start restoring databases.
+[2025-09-21 07:48:04][notice]Start replacing table tmp11e4e1_links offset:0
+[2025-09-21 07:48:04][notice]
+[2025-09-21 07:48:04][notice]Counting of rows in tmp11e4e1_links: 0
+[2025-09-21 07:48:04][notice]End restore databases.
+[2025-09-21 07:48:05][notice]Start restoring databases.
+[2025-09-21 07:48:05][notice]Start replacing table tmp11e4e1_presto_player_audio_presets offset:0
+[2025-09-21 07:48:05][notice]
+[2025-09-21 07:48:05][notice]Counting of rows in tmp11e4e1_presto_player_audio_presets: 4
+[2025-09-21 07:48:05][notice]Replacing the row in 0 line.
+[2025-09-21 07:48:05][notice]Replacing row completed. Current row:5000
+[2025-09-21 07:48:05][notice]{"result":"success","replace_row":5000,"max_replace_row":10000,"current_replace_table_finish":true,"last_msg":"Importing sql file table: tmp11e4e1_presto_player_audio_presets Replaced row: 0\/4;"}
+[2025-09-21 07:48:05][notice]End restore databases.
+[2025-09-21 07:48:07][notice]Start restoring databases.
+[2025-09-21 07:48:07][notice]Start replacing table tmp11e4e1_presto_player_email_collection offset:0
+[2025-09-21 07:48:07][notice]
+[2025-09-21 07:48:07][notice]Counting of rows in tmp11e4e1_presto_player_email_collection: 0
+[2025-09-21 07:48:07][notice]End restore databases.
+[2025-09-21 07:48:08][notice]Start restoring databases.
+[2025-09-21 07:48:08][notice]Start replacing table tmp11e4e1_presto_player_presets offset:0
+[2025-09-21 07:48:08][notice]
+[2025-09-21 07:48:08][notice]Counting of rows in tmp11e4e1_presto_player_presets: 5
+[2025-09-21 07:48:08][notice]Replacing the row in 0 line.
+[2025-09-21 07:48:08][notice]Replacing row completed. Current row:5000
+[2025-09-21 07:48:08][notice]{"result":"success","replace_row":5000,"max_replace_row":10000,"current_replace_table_finish":true,"last_msg":"Importing sql file table: tmp11e4e1_presto_player_presets Replaced row: 0\/5;"}
+[2025-09-21 07:48:08][notice]End restore databases.
+[2025-09-21 07:48:09][notice]Start restoring databases.
+[2025-09-21 07:48:09][notice]Start replacing table tmp11e4e1_presto_player_webhooks offset:0
+[2025-09-21 07:48:09][notice]
+[2025-09-21 07:48:09][notice]Counting of rows in tmp11e4e1_presto_player_webhooks: 0
+[2025-09-21 07:48:09][notice]End restore databases.
+[2025-09-21 07:48:10][notice]Start restoring databases.
+[2025-09-21 07:48:10][notice]Start replacing table tmp11e4e1_site_mail_logs offset:0
+[2025-09-21 07:48:10][notice]
+[2025-09-21 07:48:10][notice]Counting of rows in tmp11e4e1_site_mail_logs: 0
+[2025-09-21 07:48:10][notice]End restore databases.
+[2025-09-21 07:48:11][notice]Start restoring databases.
+[2025-09-21 07:48:11][notice]Start replacing table tmp11e4e1_site_mail_statuses offset:0
+[2025-09-21 07:48:11][notice]
+[2025-09-21 07:48:11][notice]Counting of rows in tmp11e4e1_site_mail_statuses: 0
+[2025-09-21 07:48:11][notice]End restore databases.
+[2025-09-21 07:48:12][notice]Start restoring databases.
+[2025-09-21 07:48:12][notice]Start replacing table tmp11e4e1_site_mail_suppressions offset:0
+[2025-09-21 07:48:12][notice]
+[2025-09-21 07:48:12][notice]Counting of rows in tmp11e4e1_site_mail_suppressions: 0
+[2025-09-21 07:48:12][notice]End restore databases.
+[2025-09-21 07:48:14][notice]Start restoring databases.
+[2025-09-21 07:48:14][notice]Start replacing table tmp11e4e1_term_relationships offset:0
+[2025-09-21 07:48:14][notice]
+[2025-09-21 07:48:14][Warning]Skipping table tmp11e4e1_term_relationships
+[2025-09-21 07:48:14][notice]End restore databases.
+[2025-09-21 07:48:15][notice]Start restoring databases.
+[2025-09-21 07:48:15][notice]Start replacing table tmp11e4e1_tm_tasks offset:0
+[2025-09-21 07:48:15][notice]
+[2025-09-21 07:48:15][notice]Counting of rows in tmp11e4e1_tm_tasks: 0
+[2025-09-21 07:48:15][notice]End restore databases.
+[2025-09-21 07:48:16][notice]Start restoring databases.
+[2025-09-21 07:48:16][notice]Start replacing table tmp11e4e1_commentmeta offset:0
+[2025-09-21 07:48:16][notice]
+[2025-09-21 07:48:16][notice]Counting of rows in tmp11e4e1_commentmeta: 0
+[2025-09-21 07:48:16][notice]End restore databases.
+[2025-09-21 07:48:17][notice]Start restoring databases.
+[2025-09-21 07:48:17][notice]Start replacing table tmp11e4e1_e_submissions_values offset:0
+[2025-09-21 07:48:17][notice]
+[2025-09-21 07:48:17][notice]Counting of rows in tmp11e4e1_e_submissions_values: 12
+[2025-09-21 07:48:17][notice]Replacing the row in 0 line.
+[2025-09-21 07:48:17][notice]Replacing row completed. Current row:5000
+[2025-09-21 07:48:17][notice]{"result":"success","replace_row":5000,"max_replace_row":10000,"current_replace_table_finish":true,"last_msg":"Importing sql file table: tmp11e4e1_e_submissions_values Replaced row: 0\/12;"}
+[2025-09-21 07:48:17][notice]End restore databases.
+[2025-09-21 07:48:19][notice]Start restoring databases.
+[2025-09-21 07:48:19][notice]Start replacing table tmp11e4e1_term_taxonomy offset:0
+[2025-09-21 07:48:19][notice]
+[2025-09-21 07:48:19][notice]Counting of rows in tmp11e4e1_term_taxonomy: 19
+[2025-09-21 07:48:19][notice]Replacing the row in 0 line.
+[2025-09-21 07:48:19][notice]Replacing row completed. Current row:5000
+[2025-09-21 07:48:19][notice]{"result":"success","replace_row":5000,"max_replace_row":10000,"current_replace_table_finish":true,"last_msg":"Importing sql file table: tmp11e4e1_term_taxonomy Replaced row: 0\/19;"}
+[2025-09-21 07:48:19][notice]End restore databases.
+[2025-09-21 07:48:20][notice]Start restoring databases.
+[2025-09-21 07:48:20][notice]Start replacing table tmp11e4e1_termmeta offset:0
+[2025-09-21 07:48:20][notice]
+[2025-09-21 07:48:20][notice]Counting of rows in tmp11e4e1_termmeta: 0
+[2025-09-21 07:48:20][notice]End restore databases.
+[2025-09-21 07:48:21][notice]Start restoring databases.
+[2025-09-21 07:48:21][notice]Start replacing table tmp11e4e1_terms offset:0
+[2025-09-21 07:48:21][notice]
+[2025-09-21 07:48:21][notice]Counting of rows in tmp11e4e1_terms: 19
+[2025-09-21 07:48:21][notice]Replacing the row in 0 line.
+[2025-09-21 07:48:21][notice]Replacing row completed. Current row:5000
+[2025-09-21 07:48:21][notice]{"result":"success","replace_row":5000,"max_replace_row":10000,"current_replace_table_finish":true,"last_msg":"Importing sql file table: tmp11e4e1_terms Replaced row: 0\/19;"}
+[2025-09-21 07:48:21][notice]End restore databases.
+[2025-09-21 07:48:22][notice]Start restoring databases.
+[2025-09-21 07:48:22][notice]Start replacing table tmp11e4e1_tm_taskmeta offset:0
+[2025-09-21 07:48:22][notice]
+[2025-09-21 07:48:22][notice]Counting of rows in tmp11e4e1_tm_taskmeta: 0
+[2025-09-21 07:48:22][notice]End restore databases.
+[2025-09-21 07:48:24][notice]Start restoring databases.
+[2025-09-21 07:48:24][notice]Start replacing table tmp11e4e1_usermeta offset:0
+[2025-09-21 07:48:24][notice]
+[2025-09-21 07:48:24][notice]Counting of rows in tmp11e4e1_usermeta: 35
+[2025-09-21 07:48:24][notice]Replacing the row in 0 line.
+[2025-09-21 07:48:24][notice]Replacing row completed. Current row:5000
+[2025-09-21 07:48:24][notice]{"result":"success","replace_row":5000,"max_replace_row":10000,"current_replace_table_finish":true,"last_msg":"Importing sql file table: tmp11e4e1_usermeta Replaced row: 0\/35;"}
+[2025-09-21 07:48:24][notice]End restore databases.
+[2025-09-21 07:48:25][notice]Start restoring databases.
+[2025-09-21 07:48:25][notice]Start replacing table tmp11e4e1_e_notes_users_relations offset:0
+[2025-09-21 07:48:25][notice]
+[2025-09-21 07:48:25][notice]Counting of rows in tmp11e4e1_e_notes_users_relations: 0
+[2025-09-21 07:48:25][notice]End restore databases.
+[2025-09-21 07:48:26][notice]Start restoring databases.
+[2025-09-21 07:48:26][notice]Start replacing table tmp11e4e1_frmt_form_entry offset:0
+[2025-09-21 07:48:26][notice]
+[2025-09-21 07:48:26][notice]Counting of rows in tmp11e4e1_frmt_form_entry: 7
+[2025-09-21 07:48:26][notice]Replacing the row in 0 line.
+[2025-09-21 07:48:26][notice]Replacing row completed. Current row:5000
+[2025-09-21 07:48:26][notice]{"result":"success","replace_row":5000,"max_replace_row":10000,"current_replace_table_finish":true,"last_msg":"Importing sql file table: tmp11e4e1_frmt_form_entry Replaced row: 0\/7;"}
+[2025-09-21 07:48:26][notice]End restore databases.
+[2025-09-21 07:48:27][notice]Start restoring databases.
+[2025-09-21 07:48:27][notice]Start replacing table tmp11e4e1_frmt_form_entry_meta offset:0
+[2025-09-21 07:48:27][notice]
+[2025-09-21 07:48:27][notice]Counting of rows in tmp11e4e1_frmt_form_entry_meta: 35
+[2025-09-21 07:48:27][notice]Replacing the row in 0 line.
+[2025-09-21 07:48:27][notice]Replacing row completed. Current row:5000
+[2025-09-21 07:48:27][notice]{"result":"success","replace_row":5000,"max_replace_row":10000,"current_replace_table_finish":true,"last_msg":"Importing sql file table: tmp11e4e1_frmt_form_entry_meta Replaced row: 0\/35;"}
+[2025-09-21 07:48:27][notice]End restore databases.
+[2025-09-21 07:48:29][notice]Start restoring databases.
+[2025-09-21 07:48:29][notice]Start replacing table tmp11e4e1_users offset:0
+[2025-09-21 07:48:29][notice]
+[2025-09-21 07:48:29][notice]Counting of rows in tmp11e4e1_users: 1
+[2025-09-21 07:48:29][notice]Replacing the row in 0 line.
+[2025-09-21 07:48:29][notice]Replacing row completed. Current row:5000
+[2025-09-21 07:48:29][notice]{"result":"success","replace_row":5000,"max_replace_row":10000,"current_replace_table_finish":true,"last_msg":"Importing sql file table: tmp11e4e1_users Replaced row: 0\/1;"}
+[2025-09-21 07:48:29][notice]End restore databases.
+[2025-09-21 07:48:30][notice]Start restoring databases.
+[2025-09-21 07:48:30][notice]Start replacing table tmp11e4e1_wpforms_payment_meta offset:0
+[2025-09-21 07:48:30][notice]
+[2025-09-21 07:48:30][notice]Counting of rows in tmp11e4e1_wpforms_payment_meta: 0
+[2025-09-21 07:48:30][notice]End restore databases.
+[2025-09-21 07:48:31][notice]Start restoring databases.
+[2025-09-21 07:48:31][notice]Start replacing table tmp11e4e1_wpo_404_detector offset:0
+[2025-09-21 07:48:31][notice]
+[2025-09-21 07:48:31][notice]Counting of rows in tmp11e4e1_wpo_404_detector: 0
+[2025-09-21 07:48:31][notice]End restore databases.
+[2025-09-21 07:48:32][notice]Start restoring databases.
+[2025-09-21 07:48:32][notice]Start replacing table tmp11e4e1_frmt_form_views offset:0
+[2025-09-21 07:48:32][notice]
+[2025-09-21 07:48:32][notice]Counting of rows in tmp11e4e1_frmt_form_views: 25
+[2025-09-21 07:48:32][notice]Replacing the row in 0 line.
+[2025-09-21 07:48:32][notice]Replacing row completed. Current row:5000
+[2025-09-21 07:48:32][notice]{"result":"success","replace_row":5000,"max_replace_row":10000,"current_replace_table_finish":true,"last_msg":"Importing sql file table: tmp11e4e1_frmt_form_views Replaced row: 0\/25;"}
+[2025-09-21 07:48:32][notice]End restore databases.
+[2025-09-21 07:48:34][notice]Start restoring databases.
+[2025-09-21 07:48:34][notice]Start replacing table tmp11e4e1_presto_player_videos offset:0
+[2025-09-21 07:48:34][notice]
+[2025-09-21 07:48:34][notice]Counting of rows in tmp11e4e1_presto_player_videos: 0
+[2025-09-21 07:48:34][notice]End restore databases.
+[2025-09-21 07:48:35][notice]Start restoring databases.
+[2025-09-21 07:48:35][notice]Start replacing table tmp11e4e1_comments offset:0
+[2025-09-21 07:48:35][notice]
+[2025-09-21 07:48:35][notice]Counting of rows in tmp11e4e1_comments: 0
+[2025-09-21 07:48:35][notice]End restore databases.
+[2025-09-21 07:48:36][notice]Start restoring databases.
+[2025-09-21 07:48:36][notice]Start replacing table tmp11e4e1_presto_player_visits offset:0
+[2025-09-21 07:48:36][notice]
+[2025-09-21 07:48:36][notice]Counting of rows in tmp11e4e1_presto_player_visits: 0
+[2025-09-21 07:48:36][notice]End restore databases.
+[2025-09-21 07:48:37][notice]Start restoring databases.
+[2025-09-21 07:48:37][notice]Start replacing table tmp11e4e1_actionscheduler_logs offset:0
+[2025-09-21 07:48:37][notice]
+[2025-09-21 07:48:37][notice]Counting of rows in tmp11e4e1_actionscheduler_logs: 656
+[2025-09-21 07:48:37][notice]Replacing the row in 0 line.
+[2025-09-21 07:48:37][notice]Replacing row completed. Current row:5000
+[2025-09-21 07:48:37][notice]{"result":"success","replace_row":5000,"max_replace_row":10000,"current_replace_table_finish":true,"last_msg":"Importing sql file table: tmp11e4e1_actionscheduler_logs Replaced row: 0\/656;"}
+[2025-09-21 07:48:37][notice]End restore databases.
+[2025-09-21 07:48:39][notice]Start restoring databases.
+[2025-09-21 07:48:39][notice]Start replacing table tmp11e4e1_e_submissions_actions_log offset:0
+[2025-09-21 07:48:39][notice]
+[2025-09-21 07:48:39][notice]Counting of rows in tmp11e4e1_e_submissions_actions_log: 5
+[2025-09-21 07:48:39][notice]Replacing the row in 0 line.
+[2025-09-21 07:48:39][notice]Replacing row completed. Current row:5000
+[2025-09-21 07:48:39][notice]{"result":"success","replace_row":5000,"max_replace_row":10000,"current_replace_table_finish":true,"last_msg":"Importing sql file table: tmp11e4e1_e_submissions_actions_log Replaced row: 0\/5;"}
+[2025-09-21 07:48:39][notice]End restore databases.
+[2025-09-21 07:48:40][notice]Start restoring databases.
+[2025-09-21 07:48:40][notice]Start replacing table tmp11e4e1_wpforms_payments offset:0
+[2025-09-21 07:48:40][notice]
+[2025-09-21 07:48:40][notice]Counting of rows in tmp11e4e1_wpforms_payments: 0
+[2025-09-21 07:48:40][notice]End restore databases.
+[2025-09-21 07:48:41][notice]Start restoring databases.
+[2025-09-21 07:48:41][notice]Start replacing table tmp11e4e1_e_notes offset:0
+[2025-09-21 07:48:41][notice]
+[2025-09-21 07:48:41][notice]Counting of rows in tmp11e4e1_e_notes: 0
+[2025-09-21 07:48:41][notice]End restore databases.
+[2025-09-21 07:48:43][notice]Start restoring databases.
+[2025-09-21 07:48:43][notice]Start replacing table tmp11e4e1_e_submissions offset:0
+[2025-09-21 07:48:43][notice]
+[2025-09-21 07:48:43][notice]Counting of rows in tmp11e4e1_e_submissions: 3
+[2025-09-21 07:48:43][notice]Replacing the row in 0 line.
+[2025-09-21 07:48:43][notice]Replacing row completed. Current row:5000
+[2025-09-21 07:48:43][notice]{"result":"success","replace_row":5000,"max_replace_row":10000,"current_replace_table_finish":true,"last_msg":"Importing sql file table: tmp11e4e1_e_submissions Replaced row: 0\/3;"}
+[2025-09-21 07:48:43][notice]End restore databases.
+[2025-09-21 07:48:44][notice]Start restoring databases.
+[2025-09-21 07:48:44][notice]Start replacing table tmp11e4e1_actionscheduler_actions offset:0
+[2025-09-21 07:48:44][notice]
+[2025-09-21 07:48:44][notice]Counting of rows in tmp11e4e1_actionscheduler_actions: 228
+[2025-09-21 07:48:44][notice]Replacing the row in 0 line.
+[2025-09-21 07:48:44][notice]Replacing row completed. Current row:5000
+[2025-09-21 07:48:44][notice]{"result":"success","replace_row":5000,"max_replace_row":10000,"current_replace_table_finish":true,"last_msg":"Importing sql file table: tmp11e4e1_actionscheduler_actions Replaced row: 0\/228;"}
+[2025-09-21 07:48:44][notice]End restore databases.
+[2025-09-21 07:48:45][notice]Start restoring databases.
+[2025-09-21 07:48:45][notice]Start replacing table tmp11e4e1_options offset:0
+[2025-09-21 07:48:45][notice]
+[2025-09-21 07:48:45][notice]Counting of rows in tmp11e4e1_options: 502
+[2025-09-21 07:48:45][notice]Replacing the row in 0 line.
+[2025-09-21 07:48:45][notice]Replacing row completed. Current row:5000
+[2025-09-21 07:48:45][notice]{"result":"success","replace_row":5000,"max_replace_row":10000,"current_replace_table_finish":true,"last_msg":"Importing sql file table: tmp11e4e1_options Replaced row: 0\/502;"}
+[2025-09-21 07:48:45][notice]End restore databases.
+[2025-09-21 07:48:47][notice]Start restoring databases.
+[2025-09-21 07:48:47][notice]Start replacing table tmp11e4e1_posts offset:0
+[2025-09-21 07:48:47][notice]
+[2025-09-21 07:48:47][notice]Counting of rows in tmp11e4e1_posts: 1110
+[2025-09-21 07:48:47][notice]Replacing the row in 0 line.
+[2025-09-21 07:48:48][notice]Replacing row completed. Current row:5000
+[2025-09-21 07:48:48][notice]{"result":"success","replace_row":5000,"max_replace_row":10000,"current_replace_table_finish":true,"last_msg":"Importing sql file table: tmp11e4e1_posts Replaced row: 0\/1110;"}
+[2025-09-21 07:48:48][notice]End restore databases.
+[2025-09-21 07:48:51][notice]Start restoring databases.
+[2025-09-21 07:48:51][notice]Start replacing table tmp11e4e1_postmeta offset:0
+[2025-09-21 07:48:51][notice]
+[2025-09-21 07:48:51][notice]Counting of rows in tmp11e4e1_postmeta: 7792
+[2025-09-21 07:48:51][notice]Replacing the row in 0 line.
+[2025-09-21 07:48:58][notice]Replacing the row in 5000 line.
+[2025-09-21 07:49:02][notice]Replacing row completed. Current row:10000
+[2025-09-21 07:49:02][notice]{"result":"success","replace_row":10000,"max_replace_row":10000,"current_replace_table_finish":true,"last_msg":"Importing sql file table: tmp11e4e1_postmeta Replaced row: 5000\/7792;"}
+[2025-09-21 07:49:02][notice]Start restoring databases.
+[2025-09-21 07:49:02][notice]Start replacing table tmp11e4e1_postmeta offset:0
+[2025-09-21 07:49:02][notice]
+[2025-09-21 07:49:02][notice]
+[2025-09-21 07:49:02][notice]UPDATE tmp11e4e1_options SET option_value="http://localhost/WhatNew" WHERE option_name="siteurl";
+[2025-09-21 07:49:02][notice]update query len:97
+[2025-09-21 07:49:02][notice]UPDATE tmp11e4e1_options SET option_value="http://localhost/WhatNew" WHERE option_name="home";
+[2025-09-21 07:49:02][notice]update query len:94
+[2025-09-21 07:49:02][notice]Restore db success
+[2025-09-21 07:49:02][notice]End restore databases.
+[2025-09-21 07:49:02][notice]Counting of rows in tmp11e4e1_postmeta: 7792
+[2025-09-21 07:49:02][notice]Replacing the row in 0 line.
+[2025-09-21 07:49:05][notice]Restore db success,now start rename temp table name prefix to new site prefix.
+[2025-09-21 07:49:05][notice]DROP TABLE IF EXISTS wp_actionscheduler_actions
+[2025-09-21 07:49:05][notice]DROP TABLE IF EXISTS wp_actionscheduler_claims
+[2025-09-21 07:49:05][notice]DROP TABLE IF EXISTS wp_actionscheduler_groups
+[2025-09-21 07:49:05][notice]DROP TABLE IF EXISTS wp_actionscheduler_logs
+[2025-09-21 07:49:05][notice]DROP TABLE IF EXISTS wp_commentmeta
+[2025-09-21 07:49:05][notice]DROP TABLE IF EXISTS wp_comments
+[2025-09-21 07:49:05][notice]DROP TABLE IF EXISTS wp_e_events
+[2025-09-21 07:49:05][notice]DROP TABLE IF EXISTS wp_e_notes
+[2025-09-21 07:49:05][notice]DROP TABLE IF EXISTS wp_e_notes_users_relations
+[2025-09-21 07:49:05][notice]DROP TABLE IF EXISTS wp_e_submissions
+[2025-09-21 07:49:05][notice]DROP TABLE IF EXISTS wp_e_submissions_actions_log
+[2025-09-21 07:49:05][notice]DROP TABLE IF EXISTS wp_e_submissions_values
+[2025-09-21 07:49:05][notice]DROP TABLE IF EXISTS wp_frmt_form_entry
+[2025-09-21 07:49:05][notice]DROP TABLE IF EXISTS wp_frmt_form_entry_meta
+[2025-09-21 07:49:05][notice]DROP TABLE IF EXISTS wp_frmt_form_reports
+[2025-09-21 07:49:05][notice]DROP TABLE IF EXISTS wp_frmt_form_views
+[2025-09-21 07:49:05][notice]DROP TABLE IF EXISTS wp_links
+[2025-09-21 07:49:05][notice]DROP TABLE IF EXISTS wp_mainwp_wpvivid
+[2025-09-21 07:49:05][notice]DROP TABLE IF EXISTS wp_mainwp_wpvivid_global
+[2025-09-21 07:49:05][notice]DROP TABLE IF EXISTS wp_mainwp_wpvivid_global_options
+[2025-09-21 07:49:05][notice]DROP TABLE IF EXISTS wp_mainwp_wpvividmeta
+[2025-09-21 07:49:06][notice]Replacing the row in 5000 line.
+[2025-09-21 07:49:09][notice]Replacing row completed. Current row:10000
+[2025-09-21 07:49:09][notice]{"result":"success","replace_row":10000,"max_replace_row":10000,"current_replace_table_finish":true,"last_msg":"Importing sql file table: tmp11e4e1_postmeta Replaced row: 5000\/7792;"}
+[2025-09-21 07:49:09][notice]DROP TABLE IF EXISTS wp_options
+[2025-09-21 07:49:09][notice]
+[2025-09-21 07:49:09][notice]DROP TABLE IF EXISTS wp_postmeta
+[2025-09-21 07:49:09][notice]UPDATE tmp11e4e1_options SET option_value="http://localhost/WhatNew" WHERE option_name="siteurl";
+[2025-09-21 07:49:09][notice]update query len:97
+[2025-09-21 07:49:09][notice]DROP TABLE IF EXISTS wp_posts
+[2025-09-21 07:49:09][notice]UPDATE tmp11e4e1_options SET option_value="http://localhost/WhatNew" WHERE option_name="home";
+[2025-09-21 07:49:09][notice]update query len:94
+[2025-09-21 07:49:09][notice]DROP TABLE IF EXISTS wp_presto_player_audio_presets
+[2025-09-21 07:49:09][notice]DROP TABLE IF EXISTS wp_presto_player_email_collection
+[2025-09-21 07:49:09][notice]Restore db success
+[2025-09-21 07:49:09][notice]End restore databases.
+[2025-09-21 07:49:09][notice]DROP TABLE IF EXISTS wp_presto_player_presets
+[2025-09-21 07:49:09][notice]DROP TABLE IF EXISTS wp_presto_player_videos
+[2025-09-21 07:49:09][notice]DROP TABLE IF EXISTS wp_presto_player_visits
+[2025-09-21 07:49:09][notice]DROP TABLE IF EXISTS wp_presto_player_webhooks
+[2025-09-21 07:49:09][notice]DROP TABLE IF EXISTS wp_site_mail_logs
+[2025-09-21 07:49:09][notice]DROP TABLE IF EXISTS wp_site_mail_statuses
+[2025-09-21 07:49:09][notice]DROP TABLE IF EXISTS wp_site_mail_suppressions
+[2025-09-21 07:49:09][notice]DROP TABLE IF EXISTS wp_term_relationships
+[2025-09-21 07:49:09][notice]DROP TABLE IF EXISTS wp_term_taxonomy
+[2025-09-21 07:49:09][notice]DROP TABLE IF EXISTS wp_termmeta
+[2025-09-21 07:49:09][notice]DROP TABLE IF EXISTS wp_terms
+[2025-09-21 07:49:09][notice]DROP TABLE IF EXISTS wp_tm_taskmeta
+[2025-09-21 07:49:09][notice]DROP TABLE IF EXISTS wp_tm_tasks
+[2025-09-21 07:49:09][notice]DROP TABLE IF EXISTS wp_usermeta
+[2025-09-21 07:49:09][notice]DROP TABLE IF EXISTS wp_users
+[2025-09-21 07:49:09][notice]DROP TABLE IF EXISTS wp_wpfm_backup
+[2025-09-21 07:49:09][notice]DROP TABLE IF EXISTS wp_wpforms_logs
+[2025-09-21 07:49:09][notice]DROP TABLE IF EXISTS wp_wpforms_payment_meta
+[2025-09-21 07:49:09][notice]DROP TABLE IF EXISTS wp_wpforms_payments
+[2025-09-21 07:49:09][notice]DROP TABLE IF EXISTS wp_wpforms_tasks_meta
+[2025-09-21 07:49:09][notice]DROP TABLE IF EXISTS wp_wpmailsmtp_debug_events
+[2025-09-21 07:49:09][notice]DROP TABLE IF EXISTS wp_wpmailsmtp_tasks_meta
+[2025-09-21 07:49:09][notice]DROP TABLE IF EXISTS wp_wpo_404_detector
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_actionscheduler_actions TO wp_actionscheduler_actions
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_actionscheduler_claims TO wp_actionscheduler_claims
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_actionscheduler_groups TO wp_actionscheduler_groups
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_actionscheduler_logs TO wp_actionscheduler_logs
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_commentmeta TO wp_commentmeta
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_comments TO wp_comments
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_e_events TO wp_e_events
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_e_notes TO wp_e_notes
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_e_notes_users_relations TO wp_e_notes_users_relations
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_e_submissions TO wp_e_submissions
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_e_submissions_actions_log TO wp_e_submissions_actions_log
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_e_submissions_values TO wp_e_submissions_values
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_frmt_form_entry TO wp_frmt_form_entry
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_frmt_form_entry_meta TO wp_frmt_form_entry_meta
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_frmt_form_reports TO wp_frmt_form_reports
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_frmt_form_views TO wp_frmt_form_views
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_links TO wp_links
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_mainwp_wpvivid TO wp_mainwp_wpvivid
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_mainwp_wpvivid_global TO wp_mainwp_wpvivid_global
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_mainwp_wpvivid_global_options TO wp_mainwp_wpvivid_global_options
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_mainwp_wpvividmeta TO wp_mainwp_wpvividmeta
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_options TO wp_options
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_postmeta TO wp_postmeta
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_posts TO wp_posts
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_presto_player_audio_presets TO wp_presto_player_audio_presets
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_presto_player_email_collection TO wp_presto_player_email_collection
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_presto_player_presets TO wp_presto_player_presets
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_presto_player_videos TO wp_presto_player_videos
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_presto_player_visits TO wp_presto_player_visits
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_presto_player_webhooks TO wp_presto_player_webhooks
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_site_mail_logs TO wp_site_mail_logs
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_site_mail_statuses TO wp_site_mail_statuses
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_site_mail_suppressions TO wp_site_mail_suppressions
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_term_relationships TO wp_term_relationships
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_term_taxonomy TO wp_term_taxonomy
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_termmeta TO wp_termmeta
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_terms TO wp_terms
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_tm_taskmeta TO wp_tm_taskmeta
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_tm_tasks TO wp_tm_tasks
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_usermeta TO wp_usermeta
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_users TO wp_users
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_wpfm_backup TO wp_wpfm_backup
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_wpforms_logs TO wp_wpforms_logs
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_wpforms_payment_meta TO wp_wpforms_payment_meta
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_wpforms_payments TO wp_wpforms_payments
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_wpforms_tasks_meta TO wp_wpforms_tasks_meta
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_wpmailsmtp_debug_events TO wp_wpmailsmtp_debug_events
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_wpmailsmtp_tasks_meta TO wp_wpmailsmtp_tasks_meta
+[2025-09-21 07:49:09][notice]RENAME TABLE tmp11e4e1_wpo_404_detector TO wp_wpo_404_detector
+[2025-09-21 07:49:10][notice]Replacing table prefix succeeded.
+[2025-09-21 07:49:10][notice]Delete migration option failed.
+[2025-09-21 07:49:10][notice]Deleting temp files.

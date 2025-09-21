@@ -1,0 +1,100 @@
+[2025-09-21 07:54:55 : INFO] - Cache for URL: http://localhost/WhatNew/ has been purged, triggered by action: save_post 
+[2025-09-21 07:54:55 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Home" has been purged, triggered by action: save_post 
+[2025-09-21 07:54:55 : INFO] - Cache for URL: http://localhost/WhatNew/ has been purged, triggered by action: save_post 
+[2025-09-21 07:54:55 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Home" has been purged, triggered by action: save_post 
+[2025-09-21 07:54:56 : INFO] - Cache for URL: http://localhost/WhatNew/ has been purged, triggered by action: save_post 
+[2025-09-21 07:54:56 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Home" has been purged, triggered by action: save_post 
+[2025-09-21 08:00:52 : INFO] - Cache for URL: http://localhost/WhatNew/become-a-seller/ has been purged, triggered by action: save_post 
+[2025-09-21 08:00:52 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Become a Seller" has been purged, triggered by action: save_post 
+[2025-09-21 08:00:52 : INFO] - Cache for URL: http://localhost/WhatNew/become-a-seller/ has been purged, triggered by action: save_post 
+[2025-09-21 08:00:52 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Become a Seller" has been purged, triggered by action: save_post 
+[2025-09-21 08:00:52 : INFO] - Cache for URL: http://localhost/WhatNew/become-a-seller/ has been purged, triggered by action: save_post 
+[2025-09-21 08:00:52 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Become a Seller" has been purged, triggered by action: save_post 
+[2025-09-21 08:42:17 : INFO] - Cache for URL: http://localhost/WhatNew/whatnew-report-form/ has been purged, triggered by action: save_post 
+[2025-09-21 08:42:17 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "whatnew Report Form" has been purged, triggered by action: save_post 
+[2025-09-21 08:48:45 : INFO] - Cache for URL: http://localhost/WhatNew/whatnew-report-form/ has been purged, triggered by action: save_post 
+[2025-09-21 08:48:45 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "whatnew Report Form" has been purged, triggered by action: save_post 
+[2025-09-21 08:48:45 : INFO] - Cache for URL: http://localhost/WhatNew/whatnew-report-form/ has been purged, triggered by action: save_post 
+[2025-09-21 08:48:45 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "whatnew Report User" has been purged, triggered by action: save_post 
+[2025-09-21 08:48:45 : INFO] - Cache for URL: http://localhost/WhatNew/whatnew-report-form/ has been purged, triggered by action: save_post 
+[2025-09-21 08:48:45 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "whatnew Report User" has been purged, triggered by action: save_post 
+[2025-09-21 08:50:49 : INFO] - Cache for URL: http://localhost/WhatNew/safety-policies/ has been purged, triggered by action: save_post 
+[2025-09-21 08:50:49 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Safety &amp; Policies" has been purged, triggered by action: save_post 
+[2025-09-21 08:50:49 : INFO] - Cache for URL: http://localhost/WhatNew/safety-policies/ has been purged, triggered by action: save_post 
+[2025-09-21 08:50:49 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Safety &amp; Policies" has been purged, triggered by action: save_post 
+[2025-09-21 08:50:49 : INFO] - Cache for URL: http://localhost/WhatNew/safety-policies/ has been purged, triggered by action: save_post 
+[2025-09-21 08:50:49 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Safety &amp; Policies" has been purged, triggered by action: save_post 
+[2025-09-21 08:52:48 : INFO] - Cache for URL: http://localhost/WhatNew/adult-explicit-items-policy/ has been purged, triggered by action: save_post 
+[2025-09-21 08:52:48 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Adult &#038; explicit items policy" has been purged, triggered by action: save_post 
+[2025-09-21 08:52:48 : INFO] - Cache for URL: http://localhost/WhatNew/adult-explicit-items-policy/ has been purged, triggered by action: save_post 
+[2025-09-21 08:52:48 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Adult &#038; explicit items policy" has been purged, triggered by action: save_post 
+[2025-09-21 08:52:48 : INFO] - Cache for URL: http://localhost/WhatNew/adult-explicit-items-policy/ has been purged, triggered by action: save_post 
+[2025-09-21 08:52:48 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Adult &#038; explicit items policy" has been purged, triggered by action: save_post 
+[2025-09-21 08:54:00 : INFO] - Cache for URL: http://localhost/WhatNew/animal-related-policy/ has been purged, triggered by action: save_post 
+[2025-09-21 08:54:00 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Animal Related Policy" has been purged, triggered by action: save_post 
+[2025-09-21 08:54:00 : INFO] - Cache for URL: http://localhost/WhatNew/animal-related-policy/ has been purged, triggered by action: save_post 
+[2025-09-21 08:54:00 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Animal Related Policy" has been purged, triggered by action: save_post 
+[2025-09-21 08:54:00 : INFO] - Cache for URL: http://localhost/WhatNew/animal-related-policy/ has been purged, triggered by action: save_post 
+[2025-09-21 08:54:00 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Animal Related Policy" has been purged, triggered by action: save_post 
+[2025-09-21 08:54:48 : INFO] - Cache for URL: http://localhost/WhatNew/animal-related-policy/ has been purged, triggered by action: save_post 
+[2025-09-21 08:54:48 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Animal Related Policy" has been purged, triggered by action: save_post 
+[2025-09-21 08:54:48 : INFO] - Cache for URL: http://localhost/WhatNew/animal-related-policy/ has been purged, triggered by action: save_post 
+[2025-09-21 08:54:48 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Animal Related Policy" has been purged, triggered by action: save_post 
+[2025-09-21 08:54:49 : INFO] - Cache for URL: http://localhost/WhatNew/animal-related-policy/ has been purged, triggered by action: save_post 
+[2025-09-21 08:54:49 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Animal Related Policy" has been purged, triggered by action: save_post 
+[2025-09-21 08:55:09 : INFO] - Cache for URL: http://localhost/WhatNew/avoiding-communication-scams-on-whatsnot/ has been purged, triggered by action: save_post 
+[2025-09-21 08:55:09 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Avoiding Communication Scams On WhatsNew" has been purged, triggered by action: save_post 
+[2025-09-21 08:55:09 : INFO] - Cache for URL: http://localhost/WhatNew/avoiding-communication-scams-on-whatsnot/ has been purged, triggered by action: save_post 
+[2025-09-21 08:55:09 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Avoiding Communication Scams On WhatsNew" has been purged, triggered by action: save_post 
+[2025-09-21 08:55:10 : INFO] - Cache for URL: http://localhost/WhatNew/avoiding-communication-scams-on-whatsnot/ has been purged, triggered by action: save_post 
+[2025-09-21 08:55:10 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Avoiding Communication Scams On WhatsNew" has been purged, triggered by action: save_post 
+[2025-09-21 08:55:33 : INFO] - Cache for URL: http://localhost/WhatNew/blocking-a-user/ has been purged, triggered by action: save_post 
+[2025-09-21 08:55:33 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Blocking a User" has been purged, triggered by action: save_post 
+[2025-09-21 08:55:33 : INFO] - Cache for URL: http://localhost/WhatNew/blocking-a-user/ has been purged, triggered by action: save_post 
+[2025-09-21 08:55:33 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Blocking a User" has been purged, triggered by action: save_post 
+[2025-09-21 08:55:33 : INFO] - Cache for URL: http://localhost/WhatNew/blocking-a-user/ has been purged, triggered by action: save_post 
+[2025-09-21 08:55:33 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Blocking a User" has been purged, triggered by action: save_post 
+[2025-09-21 08:56:13 : INFO] - Cache for URL: http://localhost/WhatNew/cad-faq/ has been purged, triggered by action: save_post 
+[2025-09-21 08:56:13 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "CAD FAQ" has been purged, triggered by action: save_post 
+[2025-09-21 08:56:13 : INFO] - Cache for URL: http://localhost/WhatNew/cad-faq/ has been purged, triggered by action: save_post 
+[2025-09-21 08:56:13 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "CAD FAQ" has been purged, triggered by action: save_post 
+[2025-09-21 08:56:13 : INFO] - Cache for URL: http://localhost/WhatNew/cad-faq/ has been purged, triggered by action: save_post 
+[2025-09-21 08:56:13 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "CAD FAQ" has been purged, triggered by action: save_post 
+[2025-09-21 09:00:47 : INFO] - Cache for URL: http://localhost/WhatNew/whatnew-deleting-form/ has been purged, triggered by action: save_post 
+[2025-09-21 09:00:47 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "WhatNew Deleting Form" has been purged, triggered by action: save_post 
+[2025-09-21 09:02:18 : INFO] - Cache for URL: http://localhost/WhatNew/whatnew-deleting-form/ has been purged, triggered by action: save_post 
+[2025-09-21 09:02:18 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "WhatNew Deleting Form" has been purged, triggered by action: save_post 
+[2025-09-21 09:02:18 : INFO] - Cache for URL: http://localhost/WhatNew/whatnew-deleting-form/ has been purged, triggered by action: save_post 
+[2025-09-21 09:02:18 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "WhatNew Deleting Form" has been purged, triggered by action: save_post 
+[2025-09-21 09:02:18 : INFO] - Cache for URL: http://localhost/WhatNew/whatnew-deleting-form/ has been purged, triggered by action: save_post 
+[2025-09-21 09:02:18 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "WhatNew Deleting Form" has been purged, triggered by action: save_post 
+[2025-09-21 09:04:30 : INFO] - Cache for URL: http://localhost/WhatNew/account/ has been purged, triggered by action: save_post 
+[2025-09-21 09:04:30 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Account" has been purged, triggered by action: save_post 
+[2025-09-21 09:04:30 : INFO] - Cache for URL: http://localhost/WhatNew/account/ has been purged, triggered by action: save_post 
+[2025-09-21 09:04:30 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Account" has been purged, triggered by action: save_post 
+[2025-09-21 09:04:30 : INFO] - Cache for URL: http://localhost/WhatNew/account/ has been purged, triggered by action: save_post 
+[2025-09-21 09:04:30 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Account" has been purged, triggered by action: save_post 
+[2025-09-21 09:10:14 : INFO] - Cache for URL: http://localhost/WhatNew/setting-up-your-mobile-app-notification-settings/ has been purged, triggered by action: save_post 
+[2025-09-21 09:10:14 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Setting up your Mobile App Notification Settings" has been purged, triggered by action: save_post 
+[2025-09-21 09:10:14 : INFO] - Cache for URL: http://localhost/WhatNew/setting-up-your-mobile-app-notification-settings/ has been purged, triggered by action: save_post 
+[2025-09-21 09:10:14 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Setting up your Mobile App Notification Settings" has been purged, triggered by action: save_post 
+[2025-09-21 09:10:14 : INFO] - Cache for URL: http://localhost/WhatNew/setting-up-your-mobile-app-notification-settings/ has been purged, triggered by action: save_post 
+[2025-09-21 09:10:14 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Setting up your Mobile App Notification Settings" has been purged, triggered by action: save_post 
+[2025-09-21 09:11:02 : INFO] - Cache for URL: http://localhost/WhatNew/update-your-email-and-password-self-service/ has been purged, triggered by action: save_post 
+[2025-09-21 09:11:02 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Update your Email and Password &#8211; Self Service" has been purged, triggered by action: save_post 
+[2025-09-21 09:11:03 : INFO] - Cache for URL: http://localhost/WhatNew/update-your-email-and-password-self-service/ has been purged, triggered by action: save_post 
+[2025-09-21 09:11:03 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Update your Email and Password &#8211; Self Service" has been purged, triggered by action: save_post 
+[2025-09-21 09:11:03 : INFO] - Cache for URL: http://localhost/WhatNew/update-your-email-and-password-self-service/ has been purged, triggered by action: save_post 
+[2025-09-21 09:11:03 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Update your Email and Password &#8211; Self Service" has been purged, triggered by action: save_post 
+[2025-09-21 09:11:29 : INFO] - Cache for URL: http://localhost/WhatNew/managing-multiple-accounts-on-whatnew/ has been purged, triggered by action: save_post 
+[2025-09-21 09:11:29 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Managing Multiple Accounts on WhatNew" has been purged, triggered by action: save_post 
+[2025-09-21 09:11:29 : INFO] - Cache for URL: http://localhost/WhatNew/managing-multiple-accounts-on-whatnew/ has been purged, triggered by action: save_post 
+[2025-09-21 09:11:29 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Managing Multiple Accounts on WhatNew" has been purged, triggered by action: save_post 
+[2025-09-21 09:11:29 : INFO] - Cache for URL: http://localhost/WhatNew/managing-multiple-accounts-on-whatnew/ has been purged, triggered by action: save_post 
+[2025-09-21 09:11:29 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "Managing Multiple Accounts on WhatNew" has been purged, triggered by action: save_post 
+[2025-09-21 09:12:02 : INFO] - Cache for URL: http://localhost/WhatNew/whatnew-support-system/ has been purged, triggered by action: save_post 
+[2025-09-21 09:12:02 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "whatnew support system" has been purged, triggered by action: save_post 
+[2025-09-21 09:12:02 : INFO] - Cache for URL: http://localhost/WhatNew/whatnew-support-system/ has been purged, triggered by action: save_post 
+[2025-09-21 09:12:02 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "whatnew support system" has been purged, triggered by action: save_post 
+[2025-09-21 09:12:02 : INFO] - Cache for URL: http://localhost/WhatNew/whatnew-support-system/ has been purged, triggered by action: save_post 
+[2025-09-21 09:12:02 : INFO] - Cache for author page URL: http://localhost/WhatNew/author/admin/ associated with post_type: page and Title: "whatnew support system" has been purged, triggered by action: save_post 
